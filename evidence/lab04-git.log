@@ -1,0 +1,5 @@
+7ea628d 2026-12-29T22:29:48+08:00 feat(lab4): add reverse functors and generic singleton command factory
+dea2a09 2026-12-29T22:29:38+08:00 test(lab4): specify reverse steering and combined B F states
+69930fa 2026-12-29T22:28:43+08:00 feat(lab3): encapsulate pose and dispatch polymorphic acceleration commands
+7742fba 2026-12-29T22:28:36+08:00 test(lab3): cover acceleration in four directions and state toggles
+1fc142f 2026-12-29T22:28:25+08:00 feat(lab2): implement default pose and basic control commands

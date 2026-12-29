@@ -1,0 +1,5 @@
+64b1b4a 2026-12-29T22:30:28+08:00 feat(lab5): support bus and sports car motion policies with unit steps
+10fe79e 2026-12-29T22:30:17+08:00 test(lab5): specify 144 vehicle state direction acceptance cases
+7ea628d 2026-12-29T22:29:48+08:00 feat(lab4): add reverse functors and generic singleton command factory
+dea2a09 2026-12-29T22:29:38+08:00 test(lab4): specify reverse steering and combined B F states
+69930fa 2026-12-29T22:28:43+08:00 feat(lab3): encapsulate pose and dispatch polymorphic acceleration commands

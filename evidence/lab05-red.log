@@ -1,0 +1,994 @@
+Running main() from C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\third_party\googletest\googletest\src\gtest_main.cc
+[==========] Running 220 tests from 10 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from Lab2Base
+[ RUN      ] Lab2Base.DefaultPoseIsOriginNorth
+[       OK ] Lab2Base.DefaultPoseIsOriginNorth (0 ms)
+[ RUN      ] Lab2Base.InitializationPreservesPose
+[       OK ] Lab2Base.InitializationPreservesPose (0 ms)
+[ RUN      ] Lab2Base.EmptyCommandsLeavePoseUnchanged
+[       OK ] Lab2Base.EmptyCommandsLeavePoseUnchanged (0 ms)
+[ RUN      ] Lab2Base.ExecutesSlideExampleInOrder
+[       OK ] Lab2Base.ExecutesSlideExampleInOrder (0 ms)
+[ RUN      ] Lab2Base.FourTurnsRestoreHeading
+[       OK ] Lab2Base.FourTurnsRestoreHeading (0 ms)
+[ RUN      ] Lab2Base.SeparateCallsPreservePose
+[       OK ] Lab2Base.SeparateCallsPreservePose (0 ms)
+[----------] 6 tests from Lab2Base (0 ms total)
+
+[----------] 4 tests from Lab1Environment
+[ RUN      ] Lab1Environment.StarterReturnsZero
+[       OK ] Lab1Environment.StarterReturnsZero (0 ms)
+[ RUN      ] Lab1Environment.StaticLibraryAddsNumbers
+[       OK ] Lab1Environment.StaticLibraryAddsNumbers (0 ms)
+[ RUN      ] Lab1Environment.MultipleSourcesAreLinked
+[       OK ] Lab1Environment.MultipleSourcesAreLinked (0 ms)
+[ RUN      ] Lab1Environment.SharedLibraryExportsFunction
+[       OK ] Lab1Environment.SharedLibraryExportsFunction (0 ms)
+[----------] 4 tests from Lab1Environment (0 ms total)
+
+[----------] 2 tests from Lab4Factory
+[ RUN      ] Lab4Factory.SingletonReusesFactoryAndCommand
+[       OK ] Lab4Factory.SingletonReusesFactoryAndCommand (0 ms)
+[ RUN      ] Lab4Factory.StoredFunctorOutlivesTemporary
+[       OK ] Lab4Factory.StoredFunctorOutlivesTemporary (0 ms)
+[----------] 2 tests from Lab4Factory (0 ms total)
+
+[----------] 5 tests from Lab3Fast
+[ RUN      ] Lab3Fast.ToggleAloneDoesNotMove
+[       OK ] Lab3Fast.ToggleAloneDoesNotMove (0 ms)
+[ RUN      ] Lab3Fast.DoubleToggleCancelsAcceleration
+[       OK ] Lab3Fast.DoubleToggleCancelsAcceleration (0 ms)
+[ RUN      ] Lab3Fast.AccelerationPersistsBetweenCalls
+[       OK ] Lab3Fast.AccelerationPersistsBetweenCalls (0 ms)
+[ RUN      ] Lab3Fast.SlideSequenceMatchesExample
+[       OK ] Lab3Fast.SlideSequenceMatchesExample (0 ms)
+[ RUN      ] Lab3Fast.InstancesHaveIndependentStates
+[       OK ] Lab3Fast.InstancesHaveIndependentStates (0 ms)
+[----------] 5 tests from Lab3Fast (0 ms total)
+
+[----------] 5 tests from Lab4Reverse
+[ RUN      ] Lab4Reverse.DoubleReverseRestoresForward
+[       OK ] Lab4Reverse.DoubleReverseRestoresForward (0 ms)
+[ RUN      ] Lab4Reverse.TogglesDoNotMoveAndPersist
+[       OK ] Lab4Reverse.TogglesDoNotMoveAndPersist (0 ms)
+[ RUN      ] Lab4Reverse.ToggleOrderIsCommutative
+[       OK ] Lab4Reverse.ToggleOrderIsCommutative (0 ms)
+[ RUN      ] Lab4Reverse.DisablingReverseDoesNotDisableFast
+[       OK ] Lab4Reverse.DisablingReverseDoesNotDisableFast (0 ms)
+[ RUN      ] Lab4Reverse.DisablingFastDoesNotDisableReverse
+[       OK ] Lab4Reverse.DisablingFastDoesNotDisableReverse (0 ms)
+[----------] 5 tests from Lab4Reverse (0 ms total)
+
+[----------] 6 tests from Lab5Sequences
+[ RUN      ] Lab5Sequences.BusAcceleratedLeftMovesBeforeTurning
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(50): error: Expected equality of these values:
+  (Pose{-2,2,'W'})
+    Which is: Pose(-2, 2, W)
+  e->Query()
+    Which is: Pose(-2, 1, W)
+[  FAILED  ] Lab5Sequences.BusAcceleratedLeftMovesBeforeTurning (0 ms)
+[ RUN      ] Lab5Sequences.SportsCarAcceleratedLeftMovesBeforeAndAfterTurning
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(54): error: Expected equality of these values:
+  (Pose{-5,1,'W'})
+    Which is: Pose(-5, 1, W)
+  e->Query()
+    Which is: Pose(-2, 1, W)
+[  FAILED  ] Lab5Sequences.SportsCarAcceleratedLeftMovesBeforeAndAfterTurning (0 ms)
+[ RUN      ] Lab5Sequences.SportsCarReverseFastPersistsAcrossCalls
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(59): error: Expected equality of these values:
+  (Pose{-5,-1,'E'})
+    Which is: Pose(-5, -1, E)
+  e->Query()
+    Which is: Pose(-2, -1, E)
+[  FAILED  ] Lab5Sequences.SportsCarReverseFastPersistsAcrossCalls (0 ms)
+[ RUN      ] Lab5Sequences.MixedVehicleStatesRemainIndependent
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(66): error: Expected equality of these values:
+  (Pose{0,-2,'E'})
+    Which is: Pose(0, -2, E)
+  bus->Query()
+    Which is: Pose(0, -1, E)
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(66): error: Expected equality of these values:
+  (Pose{1,0,'E'})
+    Which is: Pose(1, 0, E)
+  sport->Query()
+    Which is: Pose(0, 0, E)
+[  FAILED  ] Lab5Sequences.MixedVehicleStatesRemainIndependent (0 ms)
+[ RUN      ] Lab5Sequences.AllVehicleTogglesCancelIndependently
+[       OK ] Lab5Sequences.AllVehicleTogglesCancelIndependently (0 ms)
+[ RUN      ] Lab5Sequences.SafeMovementReachesInt32Boundary
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(79): error: Expected equality of these values:
+  (Pose{high,0,'E'})
+    Which is: Pose(2147483647, 0, E)
+  e->Query()
+    Which is: Pose(2147483645, 0, E)
+[  FAILED  ] Lab5Sequences.SafeMovementReachesInt32Boundary (0 ms)
+[----------] 6 tests from Lab5Sequences (0 ms total)
+
+[----------] 12 tests from All/Lab2Directions
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/0
+[       OK ] All/Lab2Directions.AppliesBasicCommand/0 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/1
+[       OK ] All/Lab2Directions.AppliesBasicCommand/1 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/2
+[       OK ] All/Lab2Directions.AppliesBasicCommand/2 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/3
+[       OK ] All/Lab2Directions.AppliesBasicCommand/3 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/4
+[       OK ] All/Lab2Directions.AppliesBasicCommand/4 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/5
+[       OK ] All/Lab2Directions.AppliesBasicCommand/5 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/6
+[       OK ] All/Lab2Directions.AppliesBasicCommand/6 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/7
+[       OK ] All/Lab2Directions.AppliesBasicCommand/7 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/8
+[       OK ] All/Lab2Directions.AppliesBasicCommand/8 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/9
+[       OK ] All/Lab2Directions.AppliesBasicCommand/9 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/10
+[       OK ] All/Lab2Directions.AppliesBasicCommand/10 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/11
+[       OK ] All/Lab2Directions.AppliesBasicCommand/11 (0 ms)
+[----------] 12 tests from All/Lab2Directions (0 ms total)
+
+[----------] 12 tests from All/Lab3FastDirections
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/0
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/0 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/1
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/1 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/2
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/2 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/3
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/3 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/4
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/4 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/5
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/5 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/6
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/6 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/7
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/7 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/8
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/8 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/9
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/9 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/10
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/10 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/11
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/11 (0 ms)
+[----------] 12 tests from All/Lab3FastDirections (0 ms total)
+
+[----------] 24 tests from All/Lab4ReverseDirections
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/0
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/0 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/1
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/1 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/2
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/2 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/3
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/3 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/4
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/4 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/5
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/5 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/6
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/6 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/7
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/7 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/8
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/8 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/9
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/9 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/10
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/10 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/11
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/11 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/12
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/12 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/13
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/13 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/14
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/14 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/15
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/15 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/16
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/16 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/17
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/17 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/18
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/18 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/19
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/19 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/20
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/20 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/21
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/21 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/22
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/22 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/23
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/23 (0 ms)
+[----------] 24 tests from All/Lab4ReverseDirections (0 ms total)
+
+[----------] 144 tests from All/Lab5Vehicles
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/0
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/0 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/1
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/1 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/2
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/2 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/3
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/3 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/4
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/4 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/5
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/5 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/6
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/6 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/7
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/7 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/8
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/8 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/9
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/9 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/10
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/10 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/11
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/11 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/12
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/12 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/13
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/13 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/14
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/14 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/15
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/15 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/16
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/16 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/17
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/17 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/18
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/18 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/19
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/19 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/20
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/20 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/21
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/21 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/22
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/22 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/23
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/23 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/24
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/24 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/25
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/25 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/26
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/26 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/27
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/27 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/28
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/28 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/29
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/29 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/30
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/30 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/31
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/31 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/32
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/32 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/33
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/33 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/34
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/34 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/35
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/35 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/36
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/36 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/37
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/37 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/38
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/38 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/39
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/39 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/40
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/40 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/41
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/41 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/42
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/42 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/43
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/43 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/44
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/44 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/45
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/45 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/46
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/46 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/47
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/47 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/48
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/48 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/49
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/49, where GetParam() = vehicle=1 heading=N commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/50
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/50, where GetParam() = vehicle=1 heading=N commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/51
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/51 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/52
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/52, where GetParam() = vehicle=1 heading=E commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/53
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/53, where GetParam() = vehicle=1 heading=E commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/54
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/54 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/55
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/55, where GetParam() = vehicle=1 heading=S commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/56
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/56, where GetParam() = vehicle=1 heading=S commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/57
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/57 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/58
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/58, where GetParam() = vehicle=1 heading=W commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/59
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/59, where GetParam() = vehicle=1 heading=W commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/60
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/60 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/61
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/61, where GetParam() = vehicle=1 heading=N commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/62
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/62, where GetParam() = vehicle=1 heading=N commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/63
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/63 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/64
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/64, where GetParam() = vehicle=1 heading=E commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/65
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/65, where GetParam() = vehicle=1 heading=E commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/66
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/66 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/67
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/67, where GetParam() = vehicle=1 heading=S commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/68
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/68, where GetParam() = vehicle=1 heading=S commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/69
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/69 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/70
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/70, where GetParam() = vehicle=1 heading=W commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/71
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/71, where GetParam() = vehicle=1 heading=W commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/72
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/72 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/73
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -5, W)
+  e->Query()
+    Which is: Pose(5, -6, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/73, where GetParam() = vehicle=1 heading=N commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/74
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -5, E)
+  e->Query()
+    Which is: Pose(5, -6, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/74, where GetParam() = vehicle=1 heading=N commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/75
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/75 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/76
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(7, -7, N)
+  e->Query()
+    Which is: Pose(6, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/76, where GetParam() = vehicle=1 heading=E commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/77
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(7, -7, S)
+  e->Query()
+    Which is: Pose(6, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/77, where GetParam() = vehicle=1 heading=E commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/78
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/78 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/79
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -9, E)
+  e->Query()
+    Which is: Pose(5, -8, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/79, where GetParam() = vehicle=1 heading=S commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/80
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -9, W)
+  e->Query()
+    Which is: Pose(5, -8, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/80, where GetParam() = vehicle=1 heading=S commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/81
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/81 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/82
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(3, -7, S)
+  e->Query()
+    Which is: Pose(4, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/82, where GetParam() = vehicle=1 heading=W commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/83
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(3, -7, N)
+  e->Query()
+    Which is: Pose(4, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/83, where GetParam() = vehicle=1 heading=W commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/84
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/84 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/85
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -9, E)
+  e->Query()
+    Which is: Pose(5, -8, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/85, where GetParam() = vehicle=1 heading=N commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/86
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -9, W)
+  e->Query()
+    Which is: Pose(5, -8, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/86, where GetParam() = vehicle=1 heading=N commands=BFR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/87
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/87 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/88
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(3, -7, S)
+  e->Query()
+    Which is: Pose(4, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/88, where GetParam() = vehicle=1 heading=E commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/89
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(3, -7, N)
+  e->Query()
+    Which is: Pose(4, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/89, where GetParam() = vehicle=1 heading=E commands=BFR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/90
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/90 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/91
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -5, W)
+  e->Query()
+    Which is: Pose(5, -6, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/91, where GetParam() = vehicle=1 heading=S commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/92
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -5, E)
+  e->Query()
+    Which is: Pose(5, -6, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/92, where GetParam() = vehicle=1 heading=S commands=BFR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/93
+[       OK ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/93 (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/94
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(7, -7, N)
+  e->Query()
+    Which is: Pose(6, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/94, where GetParam() = vehicle=1 heading=W commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/95
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(7, -7, S)
+  e->Query()
+    Which is: Pose(6, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/95, where GetParam() = vehicle=1 heading=W commands=BFR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/96
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -5, N)
+  e->Query()
+    Which is: Pose(5, -6, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/96, where GetParam() = vehicle=2 heading=N commands=M (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/97
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/97, where GetParam() = vehicle=2 heading=N commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/98
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/98, where GetParam() = vehicle=2 heading=N commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/99
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(7, -7, E)
+  e->Query()
+    Which is: Pose(6, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/99, where GetParam() = vehicle=2 heading=E commands=M (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/100
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/100, where GetParam() = vehicle=2 heading=E commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/101
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/101, where GetParam() = vehicle=2 heading=E commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/102
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -9, S)
+  e->Query()
+    Which is: Pose(5, -8, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/102, where GetParam() = vehicle=2 heading=S commands=M (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/103
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/103, where GetParam() = vehicle=2 heading=S commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/104
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/104, where GetParam() = vehicle=2 heading=S commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/105
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(3, -7, W)
+  e->Query()
+    Which is: Pose(4, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/105, where GetParam() = vehicle=2 heading=W commands=M (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/106
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/106, where GetParam() = vehicle=2 heading=W commands=L (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/107
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/107, where GetParam() = vehicle=2 heading=W commands=R (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/108
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -9, N)
+  e->Query()
+    Which is: Pose(5, -8, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/108, where GetParam() = vehicle=2 heading=N commands=BM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/109
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/109, where GetParam() = vehicle=2 heading=N commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/110
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/110, where GetParam() = vehicle=2 heading=N commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/111
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(3, -7, E)
+  e->Query()
+    Which is: Pose(4, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/111, where GetParam() = vehicle=2 heading=E commands=BM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/112
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/112, where GetParam() = vehicle=2 heading=E commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/113
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/113, where GetParam() = vehicle=2 heading=E commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/114
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -5, S)
+  e->Query()
+    Which is: Pose(5, -6, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/114, where GetParam() = vehicle=2 heading=S commands=BM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/115
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -7, W)
+  e->Query()
+    Which is: Pose(5, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/115, where GetParam() = vehicle=2 heading=S commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/116
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -7, E)
+  e->Query()
+    Which is: Pose(5, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/116, where GetParam() = vehicle=2 heading=S commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/117
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(7, -7, W)
+  e->Query()
+    Which is: Pose(6, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/117, where GetParam() = vehicle=2 heading=W commands=BM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/118
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -8, N)
+  e->Query()
+    Which is: Pose(5, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/118, where GetParam() = vehicle=2 heading=W commands=BL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/119
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -6, S)
+  e->Query()
+    Which is: Pose(5, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/119, where GetParam() = vehicle=2 heading=W commands=BR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/120
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -3, N)
+  e->Query()
+    Which is: Pose(5, -5, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/120, where GetParam() = vehicle=2 heading=N commands=FM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/121
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -6, W)
+  e->Query()
+    Which is: Pose(5, -6, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/121, where GetParam() = vehicle=2 heading=N commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/122
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -6, E)
+  e->Query()
+    Which is: Pose(5, -6, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/122, where GetParam() = vehicle=2 heading=N commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/123
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(9, -7, E)
+  e->Query()
+    Which is: Pose(7, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/123, where GetParam() = vehicle=2 heading=E commands=FM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/124
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -6, N)
+  e->Query()
+    Which is: Pose(6, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/124, where GetParam() = vehicle=2 heading=E commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/125
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -8, S)
+  e->Query()
+    Which is: Pose(6, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/125, where GetParam() = vehicle=2 heading=E commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/126
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -11, S)
+  e->Query()
+    Which is: Pose(5, -9, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/126, where GetParam() = vehicle=2 heading=S commands=FM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/127
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -8, E)
+  e->Query()
+    Which is: Pose(5, -8, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/127, where GetParam() = vehicle=2 heading=S commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/128
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -8, W)
+  e->Query()
+    Which is: Pose(5, -8, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/128, where GetParam() = vehicle=2 heading=S commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/129
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(1, -7, W)
+  e->Query()
+    Which is: Pose(3, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/129, where GetParam() = vehicle=2 heading=W commands=FM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/130
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -8, S)
+  e->Query()
+    Which is: Pose(4, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/130, where GetParam() = vehicle=2 heading=W commands=FL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/131
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -6, N)
+  e->Query()
+    Which is: Pose(4, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/131, where GetParam() = vehicle=2 heading=W commands=FR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/132
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -11, N)
+  e->Query()
+    Which is: Pose(5, -9, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/132, where GetParam() = vehicle=2 heading=N commands=BFM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/133
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -8, E)
+  e->Query()
+    Which is: Pose(5, -8, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/133, where GetParam() = vehicle=2 heading=N commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/134
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -8, W)
+  e->Query()
+    Which is: Pose(5, -8, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/134, where GetParam() = vehicle=2 heading=N commands=BFR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/135
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(1, -7, E)
+  e->Query()
+    Which is: Pose(3, -7, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/135, where GetParam() = vehicle=2 heading=E commands=BFM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/136
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -6, S)
+  e->Query()
+    Which is: Pose(4, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/136, where GetParam() = vehicle=2 heading=E commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/137
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -8, N)
+  e->Query()
+    Which is: Pose(4, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/137, where GetParam() = vehicle=2 heading=E commands=BFR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/138
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(5, -3, S)
+  e->Query()
+    Which is: Pose(5, -5, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/138, where GetParam() = vehicle=2 heading=S commands=BFM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/139
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -6, W)
+  e->Query()
+    Which is: Pose(5, -6, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/139, where GetParam() = vehicle=2 heading=S commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/140
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(4, -6, E)
+  e->Query()
+    Which is: Pose(5, -6, E)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/140, where GetParam() = vehicle=2 heading=S commands=BFR (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/141
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(9, -7, W)
+  e->Query()
+    Which is: Pose(7, -7, W)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/141, where GetParam() = vehicle=2 heading=W commands=BFM (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/142
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -8, N)
+  e->Query()
+    Which is: Pose(6, -7, N)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/142, where GetParam() = vehicle=2 heading=W commands=BFL (0 ms)
+[ RUN      ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/143
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\VehicleTest.cpp(45): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(6, -6, S)
+  e->Query()
+    Which is: Pose(6, -7, S)
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/143, where GetParam() = vehicle=2 heading=W commands=BFR (0 ms)
+[----------] 144 tests from All/Lab5Vehicles (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 220 tests from 10 test suites ran. (2 ms total)
+[  PASSED  ] 135 tests.
+[  FAILED  ] 85 tests, listed below:
+[  FAILED  ] Lab5Sequences.BusAcceleratedLeftMovesBeforeTurning
+[  FAILED  ] Lab5Sequences.SportsCarAcceleratedLeftMovesBeforeAndAfterTurning
+[  FAILED  ] Lab5Sequences.SportsCarReverseFastPersistsAcrossCalls
+[  FAILED  ] Lab5Sequences.MixedVehicleStatesRemainIndependent
+[  FAILED  ] Lab5Sequences.SafeMovementReachesInt32Boundary
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/49, where GetParam() = vehicle=1 heading=N commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/50, where GetParam() = vehicle=1 heading=N commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/52, where GetParam() = vehicle=1 heading=E commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/53, where GetParam() = vehicle=1 heading=E commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/55, where GetParam() = vehicle=1 heading=S commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/56, where GetParam() = vehicle=1 heading=S commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/58, where GetParam() = vehicle=1 heading=W commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/59, where GetParam() = vehicle=1 heading=W commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/61, where GetParam() = vehicle=1 heading=N commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/62, where GetParam() = vehicle=1 heading=N commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/64, where GetParam() = vehicle=1 heading=E commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/65, where GetParam() = vehicle=1 heading=E commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/67, where GetParam() = vehicle=1 heading=S commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/68, where GetParam() = vehicle=1 heading=S commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/70, where GetParam() = vehicle=1 heading=W commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/71, where GetParam() = vehicle=1 heading=W commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/73, where GetParam() = vehicle=1 heading=N commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/74, where GetParam() = vehicle=1 heading=N commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/76, where GetParam() = vehicle=1 heading=E commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/77, where GetParam() = vehicle=1 heading=E commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/79, where GetParam() = vehicle=1 heading=S commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/80, where GetParam() = vehicle=1 heading=S commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/82, where GetParam() = vehicle=1 heading=W commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/83, where GetParam() = vehicle=1 heading=W commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/85, where GetParam() = vehicle=1 heading=N commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/86, where GetParam() = vehicle=1 heading=N commands=BFR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/88, where GetParam() = vehicle=1 heading=E commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/89, where GetParam() = vehicle=1 heading=E commands=BFR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/91, where GetParam() = vehicle=1 heading=S commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/92, where GetParam() = vehicle=1 heading=S commands=BFR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/94, where GetParam() = vehicle=1 heading=W commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/95, where GetParam() = vehicle=1 heading=W commands=BFR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/96, where GetParam() = vehicle=2 heading=N commands=M
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/97, where GetParam() = vehicle=2 heading=N commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/98, where GetParam() = vehicle=2 heading=N commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/99, where GetParam() = vehicle=2 heading=E commands=M
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/100, where GetParam() = vehicle=2 heading=E commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/101, where GetParam() = vehicle=2 heading=E commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/102, where GetParam() = vehicle=2 heading=S commands=M
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/103, where GetParam() = vehicle=2 heading=S commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/104, where GetParam() = vehicle=2 heading=S commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/105, where GetParam() = vehicle=2 heading=W commands=M
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/106, where GetParam() = vehicle=2 heading=W commands=L
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/107, where GetParam() = vehicle=2 heading=W commands=R
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/108, where GetParam() = vehicle=2 heading=N commands=BM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/109, where GetParam() = vehicle=2 heading=N commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/110, where GetParam() = vehicle=2 heading=N commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/111, where GetParam() = vehicle=2 heading=E commands=BM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/112, where GetParam() = vehicle=2 heading=E commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/113, where GetParam() = vehicle=2 heading=E commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/114, where GetParam() = vehicle=2 heading=S commands=BM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/115, where GetParam() = vehicle=2 heading=S commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/116, where GetParam() = vehicle=2 heading=S commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/117, where GetParam() = vehicle=2 heading=W commands=BM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/118, where GetParam() = vehicle=2 heading=W commands=BL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/119, where GetParam() = vehicle=2 heading=W commands=BR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/120, where GetParam() = vehicle=2 heading=N commands=FM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/121, where GetParam() = vehicle=2 heading=N commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/122, where GetParam() = vehicle=2 heading=N commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/123, where GetParam() = vehicle=2 heading=E commands=FM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/124, where GetParam() = vehicle=2 heading=E commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/125, where GetParam() = vehicle=2 heading=E commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/126, where GetParam() = vehicle=2 heading=S commands=FM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/127, where GetParam() = vehicle=2 heading=S commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/128, where GetParam() = vehicle=2 heading=S commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/129, where GetParam() = vehicle=2 heading=W commands=FM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/130, where GetParam() = vehicle=2 heading=W commands=FL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/131, where GetParam() = vehicle=2 heading=W commands=FR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/132, where GetParam() = vehicle=2 heading=N commands=BFM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/133, where GetParam() = vehicle=2 heading=N commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/134, where GetParam() = vehicle=2 heading=N commands=BFR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/135, where GetParam() = vehicle=2 heading=E commands=BFM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/136, where GetParam() = vehicle=2 heading=E commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/137, where GetParam() = vehicle=2 heading=E commands=BFR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/138, where GetParam() = vehicle=2 heading=S commands=BFM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/139, where GetParam() = vehicle=2 heading=S commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/140, where GetParam() = vehicle=2 heading=S commands=BFR
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/141, where GetParam() = vehicle=2 heading=W commands=BFM
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/142, where GetParam() = vehicle=2 heading=W commands=BFL
+[  FAILED  ] All/Lab5Vehicles.MatchesVehicleStateDirectionMatrix/143, where GetParam() = vehicle=2 heading=W commands=BFR
+
+85 FAILED TESTS

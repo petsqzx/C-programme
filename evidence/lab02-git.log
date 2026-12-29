@@ -1,0 +1,4 @@
+1fc142f 2026-12-29T22:28:25+08:00 feat(lab2): implement default pose and basic control commands
+ce0e512 2026-12-29T22:28:19+08:00 test(lab2): specify initialization and M L R behavior
+9b39ddd 2026-12-29T22:27:57+08:00 build(lab1): verify CMake libraries and bundled GoogleTest
+a040412 2026-12-29T19:55:41+08:00 Initial commit

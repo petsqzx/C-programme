@@ -1,0 +1,192 @@
+Running main() from C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\third_party\googletest\googletest\src\gtest_main.cc
+[==========] Running 39 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from Lab2Base
+[ RUN      ] Lab2Base.DefaultPoseIsOriginNorth
+[       OK ] Lab2Base.DefaultPoseIsOriginNorth (0 ms)
+[ RUN      ] Lab2Base.InitializationPreservesPose
+[       OK ] Lab2Base.InitializationPreservesPose (0 ms)
+[ RUN      ] Lab2Base.EmptyCommandsLeavePoseUnchanged
+[       OK ] Lab2Base.EmptyCommandsLeavePoseUnchanged (0 ms)
+[ RUN      ] Lab2Base.ExecutesSlideExampleInOrder
+[       OK ] Lab2Base.ExecutesSlideExampleInOrder (0 ms)
+[ RUN      ] Lab2Base.FourTurnsRestoreHeading
+[       OK ] Lab2Base.FourTurnsRestoreHeading (0 ms)
+[ RUN      ] Lab2Base.SeparateCallsPreservePose
+[       OK ] Lab2Base.SeparateCallsPreservePose (0 ms)
+[----------] 6 tests from Lab2Base (0 ms total)
+
+[----------] 4 tests from Lab1Environment
+[ RUN      ] Lab1Environment.StarterReturnsZero
+[       OK ] Lab1Environment.StarterReturnsZero (0 ms)
+[ RUN      ] Lab1Environment.StaticLibraryAddsNumbers
+[       OK ] Lab1Environment.StaticLibraryAddsNumbers (0 ms)
+[ RUN      ] Lab1Environment.MultipleSourcesAreLinked
+[       OK ] Lab1Environment.MultipleSourcesAreLinked (0 ms)
+[ RUN      ] Lab1Environment.SharedLibraryExportsFunction
+[       OK ] Lab1Environment.SharedLibraryExportsFunction (0 ms)
+[----------] 4 tests from Lab1Environment (0 ms total)
+
+[----------] 5 tests from Lab3Fast
+[ RUN      ] Lab3Fast.ToggleAloneDoesNotMove
+[       OK ] Lab3Fast.ToggleAloneDoesNotMove (0 ms)
+[ RUN      ] Lab3Fast.DoubleToggleCancelsAcceleration
+[       OK ] Lab3Fast.DoubleToggleCancelsAcceleration (0 ms)
+[ RUN      ] Lab3Fast.AccelerationPersistsBetweenCalls
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(29): error: Expected equality of these values:
+  (Pose{0, 2, 'N'})
+    Which is: Pose(0, 2, N)
+  e->Query()
+    Which is: Pose(0, 1, N)
+[  FAILED  ] Lab3Fast.AccelerationPersistsBetweenCalls (0 ms)
+[ RUN      ] Lab3Fast.SlideSequenceMatchesExample
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(33): error: Expected equality of these values:
+  (Pose{-3, 1, 'S'})
+    Which is: Pose(-3, 1, S)
+  e->Query()
+    Which is: Pose(-1, 0, S)
+[  FAILED  ] Lab3Fast.SlideSequenceMatchesExample (0 ms)
+[ RUN      ] Lab3Fast.InstancesHaveIndependentStates
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(39): error: Expected equality of these values:
+  (Pose{0, 2, 'N'})
+    Which is: Pose(0, 2, N)
+  a->Query()
+    Which is: Pose(0, 1, N)
+[  FAILED  ] Lab3Fast.InstancesHaveIndependentStates (0 ms)
+[----------] 5 tests from Lab3Fast (0 ms total)
+
+[----------] 12 tests from All/Lab2Directions
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/0
+[       OK ] All/Lab2Directions.AppliesBasicCommand/0 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/1
+[       OK ] All/Lab2Directions.AppliesBasicCommand/1 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/2
+[       OK ] All/Lab2Directions.AppliesBasicCommand/2 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/3
+[       OK ] All/Lab2Directions.AppliesBasicCommand/3 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/4
+[       OK ] All/Lab2Directions.AppliesBasicCommand/4 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/5
+[       OK ] All/Lab2Directions.AppliesBasicCommand/5 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/6
+[       OK ] All/Lab2Directions.AppliesBasicCommand/6 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/7
+[       OK ] All/Lab2Directions.AppliesBasicCommand/7 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/8
+[       OK ] All/Lab2Directions.AppliesBasicCommand/8 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/9
+[       OK ] All/Lab2Directions.AppliesBasicCommand/9 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/10
+[       OK ] All/Lab2Directions.AppliesBasicCommand/10 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/11
+[       OK ] All/Lab2Directions.AppliesBasicCommand/11 (0 ms)
+[----------] 12 tests from All/Lab2Directions (0 ms total)
+
+[----------] 12 tests from All/Lab3FastDirections
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/0
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 2, N)
+  e->Query()
+    Which is: Pose(0, 1, N)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/0, where GetParam() = 32-byte object <4E-19 00-7A 4C-02 00-00 C8-0D 5A-66 F6-7F 00-00 00-00 00-00 02-00 00-00 4E-80 11-7A 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/1
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(2, 0, E)
+  e->Query()
+    Which is: Pose(1, 0, E)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/1, where GetParam() = 32-byte object <45-F8 AF-BE 53-00 00-00 C8-0D 5A-66 F6-7F 00-00 02-00 00-00 00-00 00-00 45-FF FF-FF 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/2
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, -2, S)
+  e->Query()
+    Which is: Pose(0, -1, S)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/2, where GetParam() = 32-byte object <53-00 00-00 00-00 00-00 C8-0D 5A-66 F6-7F 00-00 00-00 00-00 FE-FF FF-FF 53-EE 12-7A 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/3
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(-2, 0, W)
+  e->Query()
+    Which is: Pose(-1, 0, W)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/3, where GetParam() = 32-byte object <57-00 06-00 74-00 00-00 C8-0D 5A-66 F6-7F 00-00 FE-FF FF-FF 00-00 00-00 57-00 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/4
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 1, W)
+  e->Query()
+    Which is: Pose(0, 0, W)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/4, where GetParam() = 32-byte object <4E-19 00-7A 4C-02 00-00 C4-0D 5A-66 F6-7F 00-00 00-00 00-00 01-00 00-00 57-00 01-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/5
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(1, 0, N)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/5, where GetParam() = 32-byte object <45-18 E8-85 00-00 00-00 C4-0D 5A-66 F6-7F 00-00 01-00 00-00 00-00 00-00 4E-62 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/6
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, -1, E)
+  e->Query()
+    Which is: Pose(0, 0, E)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/6, where GetParam() = 32-byte object <53-19 00-7A 4C-02 00-00 C4-0D 5A-66 F6-7F 00-00 00-00 00-00 FF-FF FF-FF 45-00 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/7
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(-1, 0, S)
+  e->Query()
+    Which is: Pose(0, 0, S)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/7, where GetParam() = 32-byte object <57-F8 AF-BE 53-00 00-00 C4-0D 5A-66 F6-7F 00-00 FF-FF FF-FF 00-00 00-00 53-00 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/8
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 1, E)
+  e->Query()
+    Which is: Pose(0, 0, E)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/8, where GetParam() = 32-byte object <4E-87 10-DA FC-7F 00-00 C0-0D 5A-66 F6-7F 00-00 00-00 00-00 01-00 00-00 45-F8 AF-BE 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/9
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(1, 0, S)
+  e->Query()
+    Which is: Pose(0, 0, S)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/9, where GetParam() = 32-byte object <45-7E 11-7A 4C-02 00-00 C0-0D 5A-66 F6-7F 00-00 01-00 00-00 00-00 00-00 53-00 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/10
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, -1, W)
+  e->Query()
+    Which is: Pose(0, 0, W)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/10, where GetParam() = 32-byte object <53-19 00-7A 4C-02 00-00 C0-0D 5A-66 F6-7F 00-00 00-00 00-00 FF-FF FF-FF 57-FB AF-BE 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/11
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\FastTest.cpp(10): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(-1, 0, N)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/11, where GetParam() = 32-byte object <57-83 10-DA FC-7F 00-00 C0-0D 5A-66 F6-7F 00-00 FF-FF FF-FF 00-00 00-00 4E-01 00-7A 00-00 00-00> (0 ms)
+[----------] 12 tests from All/Lab3FastDirections (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 39 tests from 5 test suites ran. (0 ms total)
+[  PASSED  ] 24 tests.
+[  FAILED  ] 15 tests, listed below:
+[  FAILED  ] Lab3Fast.AccelerationPersistsBetweenCalls
+[  FAILED  ] Lab3Fast.SlideSequenceMatchesExample
+[  FAILED  ] Lab3Fast.InstancesHaveIndependentStates
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/0, where GetParam() = 32-byte object <4E-19 00-7A 4C-02 00-00 C8-0D 5A-66 F6-7F 00-00 00-00 00-00 02-00 00-00 4E-80 11-7A 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/1, where GetParam() = 32-byte object <45-F8 AF-BE 53-00 00-00 C8-0D 5A-66 F6-7F 00-00 02-00 00-00 00-00 00-00 45-FF FF-FF 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/2, where GetParam() = 32-byte object <53-00 00-00 00-00 00-00 C8-0D 5A-66 F6-7F 00-00 00-00 00-00 FE-FF FF-FF 53-EE 12-7A 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/3, where GetParam() = 32-byte object <57-00 06-00 74-00 00-00 C8-0D 5A-66 F6-7F 00-00 FE-FF FF-FF 00-00 00-00 57-00 00-00 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/4, where GetParam() = 32-byte object <4E-19 00-7A 4C-02 00-00 C4-0D 5A-66 F6-7F 00-00 00-00 00-00 01-00 00-00 57-00 01-00 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/5, where GetParam() = 32-byte object <45-18 E8-85 00-00 00-00 C4-0D 5A-66 F6-7F 00-00 01-00 00-00 00-00 00-00 4E-62 00-00 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/6, where GetParam() = 32-byte object <53-19 00-7A 4C-02 00-00 C4-0D 5A-66 F6-7F 00-00 00-00 00-00 FF-FF FF-FF 45-00 00-00 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/7, where GetParam() = 32-byte object <57-F8 AF-BE 53-00 00-00 C4-0D 5A-66 F6-7F 00-00 FF-FF FF-FF 00-00 00-00 53-00 00-00 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/8, where GetParam() = 32-byte object <4E-87 10-DA FC-7F 00-00 C0-0D 5A-66 F6-7F 00-00 00-00 00-00 01-00 00-00 45-F8 AF-BE 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/9, where GetParam() = 32-byte object <45-7E 11-7A 4C-02 00-00 C0-0D 5A-66 F6-7F 00-00 01-00 00-00 00-00 00-00 53-00 00-00 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/10, where GetParam() = 32-byte object <53-19 00-7A 4C-02 00-00 C0-0D 5A-66 F6-7F 00-00 00-00 00-00 FF-FF FF-FF 57-FB AF-BE 00-00 00-00>
+[  FAILED  ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/11, where GetParam() = 32-byte object <57-83 10-DA FC-7F 00-00 C0-0D 5A-66 F6-7F 00-00 FF-FF FF-FF 00-00 00-00 4E-01 00-7A 00-00 00-00>
+
+15 FAILED TESTS

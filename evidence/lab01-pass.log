@@ -1,0 +1,17 @@
+Running main() from C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\third_party\googletest\googletest\src\gtest_main.cc
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from Lab1Environment
+[ RUN      ] Lab1Environment.StarterReturnsZero
+[       OK ] Lab1Environment.StarterReturnsZero (0 ms)
+[ RUN      ] Lab1Environment.StaticLibraryAddsNumbers
+[       OK ] Lab1Environment.StaticLibraryAddsNumbers (0 ms)
+[ RUN      ] Lab1Environment.MultipleSourcesAreLinked
+[       OK ] Lab1Environment.MultipleSourcesAreLinked (0 ms)
+[ RUN      ] Lab1Environment.SharedLibraryExportsFunction
+[       OK ] Lab1Environment.SharedLibraryExportsFunction (0 ms)
+[----------] 4 tests from Lab1Environment (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 4 tests.

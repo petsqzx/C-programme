@@ -1,0 +1,14 @@
+Internal ctest changing into directory: C:/Users/克瑞斯马斯/Documents/Codex/2026-12-29/5-https-github-com-petsqzx-c/work/C-programme/build-nmake
+Test project C:/Users/克瑞斯马斯/Documents/Codex/2026-12-29/5-https-github-com-petsqzx-c/work/C-programme/build-nmake
+    Start 1: training_tests
+1/4 Test #1: training_tests ...................   Passed    0.02 sec
+    Start 2: bus_demo
+2/4 Test #2: bus_demo .........................   Passed    0.10 sec
+    Start 3: sports_demo
+3/4 Test #3: sports_demo ......................   Passed    0.01 sec
+    Start 4: environment_demo
+4/4 Test #4: environment_demo .................   Passed    0.11 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.26 sec

@@ -1,0 +1,146 @@
+Running main() from C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\third_party\googletest\googletest\src\gtest_main.cc
+[==========] Running 22 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from Lab2Base
+[ RUN      ] Lab2Base.DefaultPoseIsOriginNorth
+[       OK ] Lab2Base.DefaultPoseIsOriginNorth (0 ms)
+[ RUN      ] Lab2Base.InitializationPreservesPose
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(11): error: Expected equality of these values:
+  (Pose{-3, 7, 'W'})
+    Which is: Pose(-3, 7, W)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] Lab2Base.InitializationPreservesPose (0 ms)
+[ RUN      ] Lab2Base.EmptyCommandsLeavePoseUnchanged
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(29): error: Expected equality of these values:
+  (Pose{9, -2, 'S'})
+    Which is: Pose(9, -2, S)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] Lab2Base.EmptyCommandsLeavePoseUnchanged (0 ms)
+[ RUN      ] Lab2Base.ExecutesSlideExampleInOrder
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(33): error: Expected equality of these values:
+  (Pose{-2, 2, 'N'})
+    Which is: Pose(-2, 2, N)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] Lab2Base.ExecutesSlideExampleInOrder (0 ms)
+[ RUN      ] Lab2Base.FourTurnsRestoreHeading
+[       OK ] Lab2Base.FourTurnsRestoreHeading (0 ms)
+[ RUN      ] Lab2Base.SeparateCallsPreservePose
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(41): error: Expected equality of these values:
+  (Pose{-1, 1, 'W'})
+    Which is: Pose(-1, 1, W)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] Lab2Base.SeparateCallsPreservePose (0 ms)
+[----------] 6 tests from Lab2Base (0 ms total)
+
+[----------] 4 tests from Lab1Environment
+[ RUN      ] Lab1Environment.StarterReturnsZero
+[       OK ] Lab1Environment.StarterReturnsZero (0 ms)
+[ RUN      ] Lab1Environment.StaticLibraryAddsNumbers
+[       OK ] Lab1Environment.StaticLibraryAddsNumbers (0 ms)
+[ RUN      ] Lab1Environment.MultipleSourcesAreLinked
+[       OK ] Lab1Environment.MultipleSourcesAreLinked (0 ms)
+[ RUN      ] Lab1Environment.SharedLibraryExportsFunction
+[       OK ] Lab1Environment.SharedLibraryExportsFunction (0 ms)
+[----------] 4 tests from Lab1Environment (0 ms total)
+
+[----------] 12 tests from All/Lab2Directions
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/0
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 1, N)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/0, where GetParam() = 32-byte object <4E-BE 24-D7 FC-7F 00-00 F4-BE 4C-FD F6-7F 00-00 00-00 00-00 01-00 00-00 4E-00 00-E8 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/1
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(1, 0, E)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/1, where GetParam() = 32-byte object <45-FD 2F-E8 3C-00 00-00 F4-BE 4C-FD F6-7F 00-00 01-00 00-00 00-00 00-00 45-80 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/2
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, -1, S)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/2, where GetParam() = 32-byte object <53-00 23-D7 FC-7F 00-00 F4-BE 4C-FD F6-7F 00-00 00-00 00-00 FF-FF FF-FF 53-F7 2F-E8 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/3
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(-1, 0, W)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/3, where GetParam() = 32-byte object <57-AD 24-D7 FC-7F 00-00 F4-BE 4C-FD F6-7F 00-00 FF-FF FF-FF 00-00 00-00 57-00 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/4
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 0, W)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/4, where GetParam() = 32-byte object <4E-FD 2F-E8 3C-00 00-00 F0-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 57-FD 2F-E8 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/5
+[       OK ] All/Lab2Directions.AppliesBasicCommand/5 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/6
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 0, E)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/6, where GetParam() = 32-byte object <53-F8 2F-E8 3C-00 00-00 F0-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 45-00 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/7
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 0, S)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/7, where GetParam() = 32-byte object <57-FD 2F-E8 3C-00 00-00 F0-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 53-00 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/8
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 0, E)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/8, where GetParam() = 32-byte object <4E-00 00-00 00-00 00-00 EC-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 45-0D 4D-FD 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/9
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 0, S)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/9, where GetParam() = 32-byte object <45-00 00-00 00-01 00-00 EC-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 53-10 00-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/10
+C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\tests\BaseTest.cpp(18): error: Expected equality of these values:
+  c.expected
+    Which is: Pose(0, 0, W)
+  e->Query()
+    Which is: Pose(0, 0, N)
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/10, where GetParam() = 32-byte object <53-00 00-00 00-00 00-00 EC-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 57-00 19-00 00-00 00-00> (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/11
+[       OK ] All/Lab2Directions.AppliesBasicCommand/11 (0 ms)
+[----------] 12 tests from All/Lab2Directions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 22 tests from 3 test suites ran. (0 ms total)
+[  PASSED  ] 8 tests.
+[  FAILED  ] 14 tests, listed below:
+[  FAILED  ] Lab2Base.InitializationPreservesPose
+[  FAILED  ] Lab2Base.EmptyCommandsLeavePoseUnchanged
+[  FAILED  ] Lab2Base.ExecutesSlideExampleInOrder
+[  FAILED  ] Lab2Base.SeparateCallsPreservePose
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/0, where GetParam() = 32-byte object <4E-BE 24-D7 FC-7F 00-00 F4-BE 4C-FD F6-7F 00-00 00-00 00-00 01-00 00-00 4E-00 00-E8 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/1, where GetParam() = 32-byte object <45-FD 2F-E8 3C-00 00-00 F4-BE 4C-FD F6-7F 00-00 01-00 00-00 00-00 00-00 45-80 00-00 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/2, where GetParam() = 32-byte object <53-00 23-D7 FC-7F 00-00 F4-BE 4C-FD F6-7F 00-00 00-00 00-00 FF-FF FF-FF 53-F7 2F-E8 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/3, where GetParam() = 32-byte object <57-AD 24-D7 FC-7F 00-00 F4-BE 4C-FD F6-7F 00-00 FF-FF FF-FF 00-00 00-00 57-00 00-00 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/4, where GetParam() = 32-byte object <4E-FD 2F-E8 3C-00 00-00 F0-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 57-FD 2F-E8 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/6, where GetParam() = 32-byte object <53-F8 2F-E8 3C-00 00-00 F0-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 45-00 00-00 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/7, where GetParam() = 32-byte object <57-FD 2F-E8 3C-00 00-00 F0-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 53-00 00-00 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/8, where GetParam() = 32-byte object <4E-00 00-00 00-00 00-00 EC-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 45-0D 4D-FD 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/9, where GetParam() = 32-byte object <45-00 00-00 00-01 00-00 EC-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 53-10 00-00 00-00 00-00>
+[  FAILED  ] All/Lab2Directions.AppliesBasicCommand/10, where GetParam() = 32-byte object <53-00 00-00 00-00 00-00 EC-BE 4C-FD F6-7F 00-00 00-00 00-00 00-00 00-00 57-00 19-00 00-00 00-00>
+
+14 FAILED TESTS

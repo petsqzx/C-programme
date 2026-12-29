@@ -1,0 +1,170 @@
+Running main() from C:\Users\克瑞斯马斯\Documents\Codex\2026-12-29\5-https-github-com-petsqzx-c\work\C-programme\third_party\googletest\googletest\src\gtest_main.cc
+[==========] Running 70 tests from 8 test suites.
+[----------] Global test environment set-up.
+[----------] 6 tests from Lab2Base
+[ RUN      ] Lab2Base.DefaultPoseIsOriginNorth
+[       OK ] Lab2Base.DefaultPoseIsOriginNorth (0 ms)
+[ RUN      ] Lab2Base.InitializationPreservesPose
+[       OK ] Lab2Base.InitializationPreservesPose (0 ms)
+[ RUN      ] Lab2Base.EmptyCommandsLeavePoseUnchanged
+[       OK ] Lab2Base.EmptyCommandsLeavePoseUnchanged (0 ms)
+[ RUN      ] Lab2Base.ExecutesSlideExampleInOrder
+[       OK ] Lab2Base.ExecutesSlideExampleInOrder (0 ms)
+[ RUN      ] Lab2Base.FourTurnsRestoreHeading
+[       OK ] Lab2Base.FourTurnsRestoreHeading (0 ms)
+[ RUN      ] Lab2Base.SeparateCallsPreservePose
+[       OK ] Lab2Base.SeparateCallsPreservePose (0 ms)
+[----------] 6 tests from Lab2Base (0 ms total)
+
+[----------] 4 tests from Lab1Environment
+[ RUN      ] Lab1Environment.StarterReturnsZero
+[       OK ] Lab1Environment.StarterReturnsZero (0 ms)
+[ RUN      ] Lab1Environment.StaticLibraryAddsNumbers
+[       OK ] Lab1Environment.StaticLibraryAddsNumbers (0 ms)
+[ RUN      ] Lab1Environment.MultipleSourcesAreLinked
+[       OK ] Lab1Environment.MultipleSourcesAreLinked (0 ms)
+[ RUN      ] Lab1Environment.SharedLibraryExportsFunction
+[       OK ] Lab1Environment.SharedLibraryExportsFunction (0 ms)
+[----------] 4 tests from Lab1Environment (0 ms total)
+
+[----------] 2 tests from Lab4Factory
+[ RUN      ] Lab4Factory.SingletonReusesFactoryAndCommand
+[       OK ] Lab4Factory.SingletonReusesFactoryAndCommand (0 ms)
+[ RUN      ] Lab4Factory.StoredFunctorOutlivesTemporary
+[       OK ] Lab4Factory.StoredFunctorOutlivesTemporary (0 ms)
+[----------] 2 tests from Lab4Factory (0 ms total)
+
+[----------] 5 tests from Lab3Fast
+[ RUN      ] Lab3Fast.ToggleAloneDoesNotMove
+[       OK ] Lab3Fast.ToggleAloneDoesNotMove (0 ms)
+[ RUN      ] Lab3Fast.DoubleToggleCancelsAcceleration
+[       OK ] Lab3Fast.DoubleToggleCancelsAcceleration (0 ms)
+[ RUN      ] Lab3Fast.AccelerationPersistsBetweenCalls
+[       OK ] Lab3Fast.AccelerationPersistsBetweenCalls (0 ms)
+[ RUN      ] Lab3Fast.SlideSequenceMatchesExample
+[       OK ] Lab3Fast.SlideSequenceMatchesExample (0 ms)
+[ RUN      ] Lab3Fast.InstancesHaveIndependentStates
+[       OK ] Lab3Fast.InstancesHaveIndependentStates (0 ms)
+[----------] 5 tests from Lab3Fast (0 ms total)
+
+[----------] 5 tests from Lab4Reverse
+[ RUN      ] Lab4Reverse.DoubleReverseRestoresForward
+[       OK ] Lab4Reverse.DoubleReverseRestoresForward (0 ms)
+[ RUN      ] Lab4Reverse.TogglesDoNotMoveAndPersist
+[       OK ] Lab4Reverse.TogglesDoNotMoveAndPersist (0 ms)
+[ RUN      ] Lab4Reverse.ToggleOrderIsCommutative
+[       OK ] Lab4Reverse.ToggleOrderIsCommutative (0 ms)
+[ RUN      ] Lab4Reverse.DisablingReverseDoesNotDisableFast
+[       OK ] Lab4Reverse.DisablingReverseDoesNotDisableFast (0 ms)
+[ RUN      ] Lab4Reverse.DisablingFastDoesNotDisableReverse
+[       OK ] Lab4Reverse.DisablingFastDoesNotDisableReverse (0 ms)
+[----------] 5 tests from Lab4Reverse (0 ms total)
+
+[----------] 12 tests from All/Lab2Directions
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/0
+[       OK ] All/Lab2Directions.AppliesBasicCommand/0 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/1
+[       OK ] All/Lab2Directions.AppliesBasicCommand/1 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/2
+[       OK ] All/Lab2Directions.AppliesBasicCommand/2 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/3
+[       OK ] All/Lab2Directions.AppliesBasicCommand/3 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/4
+[       OK ] All/Lab2Directions.AppliesBasicCommand/4 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/5
+[       OK ] All/Lab2Directions.AppliesBasicCommand/5 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/6
+[       OK ] All/Lab2Directions.AppliesBasicCommand/6 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/7
+[       OK ] All/Lab2Directions.AppliesBasicCommand/7 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/8
+[       OK ] All/Lab2Directions.AppliesBasicCommand/8 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/9
+[       OK ] All/Lab2Directions.AppliesBasicCommand/9 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/10
+[       OK ] All/Lab2Directions.AppliesBasicCommand/10 (0 ms)
+[ RUN      ] All/Lab2Directions.AppliesBasicCommand/11
+[       OK ] All/Lab2Directions.AppliesBasicCommand/11 (0 ms)
+[----------] 12 tests from All/Lab2Directions (0 ms total)
+
+[----------] 12 tests from All/Lab3FastDirections
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/0
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/0 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/1
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/1 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/2
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/2 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/3
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/3 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/4
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/4 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/5
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/5 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/6
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/6 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/7
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/7 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/8
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/8 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/9
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/9 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/10
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/10 (0 ms)
+[ RUN      ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/11
+[       OK ] All/Lab3FastDirections.AcceleratedCommandMatchesRequirement/11 (0 ms)
+[----------] 12 tests from All/Lab3FastDirections (0 ms total)
+
+[----------] 24 tests from All/Lab4ReverseDirections
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/0
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/0 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/1
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/1 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/2
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/2 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/3
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/3 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/4
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/4 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/5
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/5 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/6
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/6 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/7
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/7 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/8
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/8 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/9
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/9 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/10
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/10 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/11
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/11 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/12
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/12 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/13
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/13 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/14
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/14 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/15
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/15 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/16
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/16 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/17
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/17 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/18
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/18 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/19
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/19 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/20
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/20 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/21
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/21 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/22
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/22 (0 ms)
+[ RUN      ] All/Lab4ReverseDirections.ReverseAndFastComposition/23
+[       OK ] All/Lab4ReverseDirections.ReverseAndFastComposition/23 (0 ms)
+[----------] 24 tests from All/Lab4ReverseDirections (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 70 tests from 8 test suites ran. (0 ms total)
+[  PASSED  ] 70 tests.
